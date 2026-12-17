@@ -233,7 +233,49 @@
     if (e.key === "ArrowRight") show(idx + 1);
     if (e.key === "ArrowLeft") show(idx - 1);
   });
-  $$("[data-lb]").forEach((el) => { el.setAttribute("role", "button"); el.tabIndex = 0; el.addEventListener("keydown", (e) => { if (e.key === "Enter") openLb(el); }); });
+  $$("[data-lb]").forEach((el) => {
+    if (el.closest("[hidden]")) return; // gallery sources, not clickable themselves
+    el.setAttribute("role", "button"); el.tabIndex = 0;
+    el.addEventListener("keydown", (e) => { if (e.key === "Enter") openLb(el); });
+  });
+
+  // "View full file" buttons open the original pages of a document
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-gallery]");
+    if (!b) return;
+    const items = $$(`[data-lb="${b.dataset.gallery}"]`);
+    if (items.length) openLb(items[Math.min(+(b.dataset.start || 0), items.length - 1)]);
+  });
+
+  /* ---------- Tabs ---------- */
+  $$("[data-tabs]").forEach((wrap) => {
+    const tabs = $$('[role="tab"]', wrap), ink = $(".tab-ink", wrap);
+    const moveInk = (t) => { ink.style.left = t.offsetLeft + "px"; ink.style.width = t.offsetWidth + "px"; };
+    const select = (t, focus) => {
+      tabs.forEach((x) => {
+        const on = x === t;
+        x.setAttribute("aria-selected", on); x.tabIndex = on ? 0 : -1;
+        $("#" + x.getAttribute("aria-controls")).hidden = !on;
+      });
+      moveInk(t);
+      const l = t.parentElement; if (l.scrollWidth > l.clientWidth) l.scrollTo({ left: t.offsetLeft - 16, behavior: "smooth" });
+      if (focus) t.focus();
+      window.ScrollTrigger && ScrollTrigger.refresh();
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener("click", () => select(t));
+      t.addEventListener("keydown", (e) => {
+        const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+        if (d) { e.preventDefault(); select(tabs[(i + d + tabs.length) % tabs.length], true); }
+      });
+    });
+    const init = () => moveInk(tabs.find((t) => t.getAttribute("aria-selected") === "true") || tabs[0]);
+    init(); addEventListener("resize", init); document.fonts && document.fonts.ready.then(init);
+  });
+
+  /* ---------- Skill meters fill when seen ---------- */
+  const meterIO = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); meterIO.unobserve(en.target); } }), { threshold: 0.4 });
+  $$("[data-meters]").forEach((m) => meterIO.observe(m));
 
   /* ---------- Without GSAP: simple reveal ---------- */
   if (!hasGSAP || reduce) {
