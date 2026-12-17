@@ -12,7 +12,7 @@ The visual direction for this portfolio. We borrow the *style* (dark editorial, 
 | `--white` | `#ffffff` | headings |
 | `--body` | `#d4d4d4` | paragraph text |
 | `--grey` | `#8c8c8c` | labels, meta, inactive items |
-| `--gold` | `#cea04c` | the single accent: full stops after headings, eyebrows, primary buttons |
+| `--gold` | `#60a5fa` | the single accent: full stops after headings, eyebrows, primary buttons |
 | `--gold-light` | `#e2bf7e` | gold hover |
 
 ## Typography

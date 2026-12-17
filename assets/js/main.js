@@ -44,7 +44,7 @@
   const header = `
   <header class="site-header" id="site-header">
     <a class="brand" href="index.html#top" aria-label="Home">
-      <span class="brand-badge">IPP</span>
+      <span class="brand-badge">IAN<i>.</i></span>
       <span class="brand-text">Ian Pierce Pactol<small>BPE 117 E-Portfolio</small></span>
     </a>
     <nav class="top-nav" aria-label="Pages">
