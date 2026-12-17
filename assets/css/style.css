@@ -94,15 +94,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .brand { display: inline-flex; align-items: center; gap: .7rem; justify-self: start; }
 .brand-badge {
-  width: 48px; height: 48px; border-radius: 50%;
-  border: 1px solid var(--gold); color: var(--white);
-  display: grid; place-items: center;
-  font-family: var(--display); font-size: 1rem; letter-spacing: .04em;
-  transition: background .3s, color .3s;
+  font-family: var(--display); font-size: 1.9rem; line-height: 1; letter-spacing: .02em;
+  color: var(--white); white-space: nowrap; transition: color .3s;
 }
-.brand-badge i { font-style: normal; color: var(--gold); transition: color .3s; }
-.brand:hover .brand-badge { background: var(--gold); color: var(--black); }
-.brand:hover .brand-badge i { color: var(--black); }
+.brand-badge i { font-style: normal; color: var(--gold); }
+.brand:hover .brand-badge { color: var(--gold); }
 .brand-text { font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; line-height: 1.3; color: var(--white); }
 .brand-text small { display: block; color: var(--grey); letter-spacing: .14em; }
 
