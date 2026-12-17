@@ -1,109 +1,239 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ian Pierce — E-Portfolio</title>
-  <meta name="description" content="E-portfolio of Ian Pierce: projects, skills and experience." />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ian Pierce Pactol — E-Portfolio</title>
+  <meta name="description" content="E-Portfolio of Ian Pierce G. Pactol for BPE 117 – Coordinated School Health Program, MSU-IIT.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Ian Pierce Pactol — E-Portfolio">
+  <meta property="og:description" content="BPE 117 – Coordinated School Health Program · MSU-IIT">
+  <meta property="og:image" content="assets/img/hero.jpg">
+  <link rel="icon" href="assets/img/msu-iit-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
-  <header class="site-header">
-    <nav class="nav container">
-      <a href="#top" class="logo">IP</a>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<body data-page="home">
+  <div class="loader" aria-hidden="true">
+    <div class="count"><b>0</b><span>%</span></div>
+    <div class="who">Ian Pierce Pactol · E-Portfolio</div>
+    <div class="bar"></div>
+  </div>
 
   <main id="top">
-    <section class="hero container">
-      <p class="eyebrow">Hello, I'm</p>
-      <h1>Ian Pierce</h1>
-      <p class="tagline">Student · Developer · Designer — replace this with a one-line summary of who you are.</p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">View my work</a>
-        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    <!-- ===================== HOME / HERO ===================== -->
+    <section class="hero" data-intro aria-label="Home">
+      <div class="hero-sub"><p>BPE 117 — Coordinated School Health Program</p></div>
+      <div class="hero-stage">
+        <div class="hero-media"><img src="assets/img/hero.jpg" alt="Portrait of Ian Pierce Pactol"></div>
+      </div>
+      <div class="hero-title"><h1 class="display"><span class="word">E-Portfolio</span><span class="word dot">.</span></h1></div>
+      <div class="hero-meta">
+        <span><strong>Ian Pierce Pactol</strong><br>Bachelor of Physical Education</span>
+        <span class="scroll-cue"><i></i>Scroll</span>
+        <span style="text-align:right">MSU-IIT<br><strong>College of Education</strong></span>
       </div>
     </section>
 
-    <section id="about" class="section container">
-      <h2>About me</h2>
-      <p>Write a short introduction here: your background, what you study or do, what you care about, and what you're looking for next.</p>
-    </section>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Coordinated School Health Program <b>✦</b></span><span>BPE 117 <b>✦</b></span><span>Clinical Duty <b>✦</b></span><span>Community Health <b>✦</b></span><span>BPE 118 <b>✦</b></span>
+        <span>Coordinated School Health Program <b>✦</b></span><span>BPE 117 <b>✦</b></span><span>Clinical Duty <b>✦</b></span><span>Community Health <b>✦</b></span><span>BPE 118 <b>✦</b></span>
+      </div>
+    </div>
 
-    <section id="projects" class="section container">
-      <h2>Projects</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>Project One</h3>
-          <p>A short description of the project, your role, and the outcome.</p>
-          <p class="tags"><span>HTML</span><span>CSS</span></p>
-          <a href="#" class="card-link">View project →</a>
-        </article>
-        <article class="card">
-          <h3>Project Two</h3>
-          <p>A short description of the project, your role, and the outcome.</p>
-          <p class="tags"><span>Research</span><span>Design</span></p>
-          <a href="#" class="card-link">View project →</a>
-        </article>
-        <article class="card">
-          <h3>Project Three</h3>
-          <p>A short description of the project, your role, and the outcome.</p>
-          <p class="tags"><span>JavaScript</span></p>
-          <a href="#" class="card-link">View project →</a>
-        </article>
+    <!-- ===================== COURSE DESCRIPTION ===================== -->
+    <section class="section" id="course">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">The Courses</p>
+            <h2 class="display h-xl"><span class="mask"><span>Course</span></span><span class="mask"><span>Description<span class="dot">.</span></span></span></h2>
+          </div>
+          <p class="lead reveal">Two courses, one goal: a school environment where every learner can grow healthy, safe and well.</p>
+        </div>
+        <div class="course-rows">
+          <article class="course-row reveal">
+            <span class="idx">01</span>
+            <h3 class="display h-l">BPE 117</h3>
+            <p>This course deals with the activities and services designed to promote the student's optimum development. The eight health-related areas cover all aspects of the school environment. This includes family and community health involvement, comprehensive school health education, physical education, school health services, nutrition services, counseling, and psychological social services, a healthy school environment and school site, and health promotion for staff.</p>
+          </article>
+          <article class="course-row reveal">
+            <span class="idx">02</span>
+            <h3 class="display h-l">BPE 118</h3>
+            <p>This course deals with the activities and services designed to promote the student's optimum development. The eight health-related areas cover all aspects of the school environment. This includes family and community health involvement, comprehensive school health education, physical education, school health services, nutrition services, counseling, and psychological social services, a healthy school environment and school site, and health promotion for staff.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="skills" class="section container">
-      <h2>Skills</h2>
-      <ul class="skills">
-        <li>Skill one</li>
-        <li>Skill two</li>
-        <li>Skill three</li>
-        <li>Skill four</li>
-        <li>Skill five</li>
-      </ul>
+    <!-- ===================== MSU-IIT ===================== -->
+    <section class="section bg-ink" id="msu-iit">
+      <div class="wrap">
+        <div class="inst-top reveal">
+          <img src="assets/img/msu-iit-logo.png" alt="MSU-IIT logo" width="84" height="84">
+          <div>
+            <p class="eyebrow">Mission and Vision</p>
+            <p class="display">MSU-IIT<span class="dot">.</span></p>
+          </div>
+        </div>
+
+        <div class="vm-grid">
+          <article class="vm-card reveal">
+            <span class="num">01 — VISION</span>
+            <h3 class="display h-l">Vision<span class="dot">.</span></h3>
+            <p>A research university committed to the holistic development of the individual and society.</p>
+          </article>
+          <article class="vm-card reveal">
+            <span class="num">02 — MISSION</span>
+            <h3 class="display h-l">Mission<span class="dot">.</span></h3>
+            <p>To provide quality education for the sustainable development of the nation and the global community.</p>
+          </article>
+        </div>
+
+        <div class="values">
+          <div class="values-intro">
+            <h3 class="display h-l"><span class="mask"><span>Core Values<span class="dot">.</span></span></span></h3>
+            <p class="lead reveal">To realize our vision and mission, we dedicate ourselves to the following code of conduct:</p>
+          </div>
+          <div class="value-row reveal"><span class="display">Honor and Excellence</span><span class="tag">Value 01</span></div>
+          <div class="value-row reveal"><span class="display">Service and Compassion</span><span class="tag">Value 02</span></div>
+          <div class="value-row reveal"><span class="display">Resilience and Innovation</span><span class="tag">Value 03</span></div>
+        </div>
+
+        <div class="philosophy">
+          <p class="eyebrow reveal">Educational Philosophy</p>
+          <blockquote class="reveal">Grounded in its multicultural context, MSU-IIT's inclusive and transformative education empowers its students to become <em>changemakers, innovators, and peacebuilders.</em></blockquote>
+        </div>
+      </div>
     </section>
 
-    <section id="experience" class="section container">
-      <h2>Experience &amp; education</h2>
-      <ol class="timeline">
-        <li>
-          <span class="when">2025 — Present</span>
-          <h3>Role or degree</h3>
-          <p>Organization or school — what you did or learned.</p>
-        </li>
-        <li>
-          <span class="when">2023 — 2025</span>
-          <h3>Role or degree</h3>
-          <p>Organization or school — what you did or learned.</p>
-        </li>
-      </ol>
+    <!-- ===================== CV ===================== -->
+    <section class="section" id="cv">
+      <div class="wrap cv-grid">
+        <div>
+          <p class="eyebrow reveal">Curriculum Vitae</p>
+          <h2 class="display h-l"><span class="mask"><span>Ian Pierce</span></span><span class="mask"><span>G. Pactol<span class="dot">.</span></span></span></h2>
+          <p class="lead reveal" style="margin-top:1.5rem">An aspiring educator and academic achiever with a strong background in Physical Education and performing arts, committed to becoming an educator who inspires and supports students in their learning journey.</p>
+          <ul class="cv-facts">
+            <li class="reveal"><span>Studying</span><span>Physical Education (BPED) — Mindanao State University – Iligan Institute of Technology</span></li>
+            <li class="reveal"><span>Skills</span><span>Leadership and Team Management · Effective Communication · Creativity and Adaptability · Teamwork and Collaboration</span></li>
+            <li class="reveal"><span>Highlights</span><span>2025 DanzTrack Competition Champion · 2022 Diyandi Festival Champion · Basic Life Support</span></li>
+          </ul>
+          <div class="btn-row reveal" style="margin-top:2rem">
+            <a class="btn btn-gold" href="assets/pdf/Ian-Pierce-Pactol-CV.pdf" target="_blank" rel="noopener">Download CV <span class="arrow">↓</span></a>
+            <a class="btn" href="#" data-lb="cv" data-full="assets/img/docs/cv-1.jpg" data-caption="Curriculum Vitae">View full size <span class="arrow">→</span></a>
+          </div>
+        </div>
+        <div class="cv-paper reveal">
+          <div class="glow"></div>
+          <img class="sheet" src="assets/img/docs/cv-1.jpg" alt="Curriculum Vitae of Ian Pierce G. Pactol" loading="lazy" data-lb="cv-sheet" data-full="assets/img/docs/cv-1.jpg" data-caption="Curriculum Vitae">
+        </div>
+      </div>
     </section>
 
-    <section id="contact" class="section container">
-      <h2>Contact</h2>
-      <p>Want to work together or have a question? Reach out.</p>
-      <ul class="contact-links">
-        <li><a href="mailto:you@example.com">Email</a></li>
-        <li><a href="https://github.com/fahmipetiilan" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
-      </ul>
+    <!-- ===================== CLO / PLO ===================== -->
+    <section class="section bg-ink" id="clo-plo">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">Learning Outcomes</p>
+            <h2 class="display h-xl"><span class="mask"><span>CLO / PLO<span class="dot">.</span></span></span></h2>
+          </div>
+          <p class="lead reveal">What each course sets out to achieve, and how it connects to the Bachelor of Physical Education program.</p>
+        </div>
+
+        <!-- BPE 117 -->
+        <div class="course-block">
+          <span class="course-tag reveal">BPE 117</span>
+          <p class="sub-head reveal">Course Learning Outcomes</p>
+          <div class="clo-grid">
+            <article class="clo-card reveal"><span class="code">CLO1</span><p>Conceptualize the Coordinated School Health Program and Services.</p></article>
+            <article class="clo-card reveal"><span class="code">CLO2</span><p>Assess the stakeholders satisfaction of the existing School Health Programs and Services.</p></article>
+            <article class="clo-card reveal"><span class="code">CLO3</span><p>Recommend a research-based Coordinated School Health Activities for the enhancement of the school health and services in the school settings.</p></article>
+          </div>
+
+          <div class="outcome-split">
+            <div>
+              <p class="sub-head reveal">Program Learning Outcomes</p>
+              <ul class="outcome-list">
+                <li class="reveal"><span class="k">PLO7</span><span class="v">Use appropriate assessments in, as and for student and client learning.</span></li>
+                <li class="reveal"><span class="k">PLO11</span><span class="v">Communicate effectively with PE practitioners, other professionals and stakeholders.</span></li>
+                <li class="reveal"><span class="k">PLO5</span><span class="v">Plan and implement safe and effective physical activity programs to address the needs of the individual in school and/or industry settings.</span></li>
+              </ul>
+            </div>
+            <div class="duty-box reveal" id="clinical-duty" style="margin-top:0;grid-template-columns:1fr">
+              <div>
+                <p class="eyebrow">Clinical Duty</p>
+                <h3 class="display h-m" style="margin-top:1rem">Clinical Duty<span class="dot">.</span></h3>
+              </div>
+              <ul class="outcome-list">
+                <li><span class="k">PLO5</span><span class="v">Plan and implement safe and effective physical activity programs to address the needs of the individual in school and/or industry settings.</span></li>
+                <li><span class="k">PLO10</span><span class="v">Pursue lifelong learning for personal and professional development.</span></li>
+              </ul>
+              <a class="btn" href="documentation.html#days">See the clinical duty series <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- BPE 118 -->
+        <div class="course-block">
+          <span class="course-tag reveal">BPE 118</span>
+          <div class="outcome-split" style="margin-top:0">
+            <div>
+              <p class="sub-head reveal">Course Learning Outcomes</p>
+              <p class="muted reveal" style="margin-bottom:1rem">At the end of the semester, the students should be able to:</p>
+              <ul class="outcome-list">
+                <li class="reveal"><span class="k">CLO1</span><span class="v">Produce a written policy analysis paper evaluating local nutrition services, pollution control, and environmental protection laws for community stakeholders, and assessing their direct impact on personal wellness and public health outcomes.</span></li>
+                <li class="reveal"><span class="k">CLO2</span><span class="v">Perform a practical skills demonstration through a video-recorded presentation of standard emergency care and first aid for families and school peers, to ensure prompt, accurate, and life-saving responses during health emergencies.</span></li>
+                <li class="reveal"><span class="k">CLO3</span><span class="v">Develop an evidence-based community health intervention proposal, based on survey data and interviews from a barangay health center visit, submitted to barangay health center personnel and local officials, to address identified local health challenges with actionable, data-driven solutions.</span></li>
+                <li class="reveal"><span class="k">CLO4</span><span class="v">Create a digital health advocacy portfolio evaluating campus health services and safety, targeted at school administrators and the student body, promoting a safe and healthy campus environment.</span></li>
+              </ul>
+            </div>
+            <div>
+              <p class="sub-head reveal">Program Learning Outcomes</p>
+              <ul class="outcome-list">
+                <li class="reveal"><span class="k">a</span><span class="v">Apply scientific and evidence-based practices essential to the educational and learning processes in Physical Education and Health.</span></li>
+                <li class="reveal"><span class="k">b</span><span class="v">Demonstrate firm work/professional ethics.</span></li>
+                <li class="reveal"><span class="k">c</span><span class="v">Cultivate solidarity by working and dealing with/relating to others harmoniously.</span></li>
+                <li class="reveal"><span class="k">d</span><span class="v">Promote the advancement of the profession by making sense of and getting involved in current discourse that impact on the profession.</span></li>
+                <li class="reveal"><span class="k">e</span><span class="v">Pursue lifelong learning for personal and professional development.</span></li>
+                <li class="reveal"><span class="k">f</span><span class="v">Communicate effectively with PE practitioners, other professionals and stakeholders.</span></li>
+                <li class="reveal"><span class="k">g</span><span class="v">Use oral, written, and technology formats deftly.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta">
+      <div class="floaters" aria-hidden="true">
+        <img src="assets/img/clinic/IMG_6196.jpg" alt="" style="top:8%;left:6%" loading="lazy">
+        <img src="assets/img/clinic/IMG_6233.jpg" alt="" style="top:14%;right:9%" loading="lazy">
+        <img src="assets/img/clinic/IMG_6404.jpg" alt="" style="bottom:10%;left:16%" loading="lazy">
+        <img src="assets/img/clinic/IMG_6445.jpg" alt="" style="bottom:6%;right:20%" loading="lazy">
+      </div>
+      <div class="wrap">
+        <p class="eyebrow reveal">Next</p>
+        <h2 class="display h-xl" style="margin-top:1rem"><span class="mask"><span>Inside the</span></span><span class="mask"><span>Clinical Duty<span class="dot">.</span></span></span></h2>
+        <div class="btn-row reveal">
+          <a class="btn btn-gold" href="documentation.html">Documentation <span class="arrow">→</span></a>
+          <a class="btn" href="report.html">Reports <span class="arrow">→</span></a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer container">
-    <p>© <span id="year"></span> Ian Pierce</p>
-  </footer>
+  <noscript><nav style="padding:1rem;text-align:center"><a href="index.html">Home</a> · <a href="documentation.html">Documentation</a> · <a href="report.html">Report</a></nav></noscript>
 
-  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
