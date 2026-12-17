@@ -105,7 +105,6 @@
           ${DOWNLOADS.map(([t, h]) => `<a href="${h}" target="_blank" rel="noopener">${t.replace(" (PDF)", "")}</a>`).join("")}
         </div>
       </div>
-      <div class="footer-big display">All rights reserved<span class="dot">.</span></div>
       <div class="footer-bottom"><span>© 2026 Ian Pierce Pactol</span><span>BPE 117 · Coordinated School Health Program</span></div>
     </div>
   </footer>`;
