@@ -1,4 +1,4 @@
-# E-Portfolio
+# Ian Pierce — E-Portfolio
 
 A personal e-portfolio website — plain HTML, CSS and JavaScript, no build step. Deployed free on [Vercel](https://vercel.com).
 
