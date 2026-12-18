@@ -13,8 +13,8 @@ Images matched by comparing them to the draft, not by file name.
 | 5 | Clinical duty | Text only (PLO5, PLO10) | Matched |
 | 6 | Documentation: Day 1 (Nov 13, 2026, MSU-IIT IDS Clinic) | `IMG_6196`, `IMG_6193`, `IMG_6192` | Matched |
 | 6 | Documentation: Day 2 (Nov 19, 2026, MSU-IIT IDS Clinic) | `IMG_6233`, `IMG_6216`, `IMG_6207` | Matched |
-| 6 | Documentation: Day 3 (Nov 27, 2026, MSU-IIT Clinic) | `IMG_6404`, **missing** (person reading papers in front of blue binders), `IMG_6352` | 1 missing |
-| 6 | Documentation: Day 4 (Dec 3, 2026, MSU-IIT Clinic) | `IMG_6445`, `IMG_6448`, **missing** (gloved student in "SHS" shirt facing camera, smiling student seated right) | 1 missing |
+| 6 | Documentation: Day 3 (Nov 27, 2026, MSU-IIT Clinic) | `IMG_6404`, `day 3 Middle photo (1).png` → `day3-middle.jpg`, `IMG_6352` | Matched |
+| 6 | Documentation: Day 4 (Dec 3, 2026, MSU-IIT Clinic) | `IMG_6445`, `IMG_6448`, `day 4 third photo (1).png` → `day4-third.jpg` | Matched |
 | 7 | DTR (clinical duty) | `IMG_6589` | Matched |
 | 8 | Clinical duty site | Text only (Day 1–4 dates and clinics) | Matched |
 | 9 | Concept Report | `G4 of BPE117 CONCEPT REPORT.pdf` pp. 1–2 (= `Screenshot … 6.05.14 PM`, `6.05.33 PM`) | Matched |
