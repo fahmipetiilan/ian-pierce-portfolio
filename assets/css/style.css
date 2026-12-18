@@ -662,3 +662,31 @@ html, body { overflow-x: clip; }
 .brief-list dt { font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin-bottom: .4rem; }
 .brief-list dd b { color: var(--body); font-weight: 500; }
 @media (max-width: 760px) { .brief-courses, .brief-list { grid-template-columns: 1fr; } }
+
+/* ---------- SDG proposal + BHC ---------- */
+.sdg-goals { display: flex; gap: 1px; background: var(--line); border: 1px solid var(--line); border-top: 0; }
+.sdg-goal { flex: 1; display: flex; align-items: center; gap: 1rem; background: var(--black); padding: 1rem 1.3rem; }
+.sdg-goal .no { font-family: var(--display); font-size: 1.4rem; color: var(--black); background: var(--gold); padding: .2rem .6rem; letter-spacing: .03em; }
+.sdg-goal p { color: var(--white); font-size: .95rem; }
+.tabs { margin-top: clamp(2rem, 4vw, 3rem); }
+.steps { list-style: none; counter-reset: s; display: grid; gap: 1rem; }
+.steps li { counter-increment: s; position: relative; padding-left: 3rem; color: var(--body); font-size: .95rem; line-height: 1.65; }
+.steps li::before { content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: .05rem; font-family: var(--display); color: var(--gold); font-size: 1.15rem; }
+.steps b, .two-col p b { color: var(--white); font-weight: 600; }
+.sched-table tbody th { white-space: nowrap; }
+.sched-table tr.me td, .sched-table tr.me th { color: var(--gold-light); }
+.team-list { list-style: none; border-top: 1px solid var(--line); }
+.team-list li { display: flex; justify-content: space-between; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--line); color: var(--white); }
+.team-list li span { font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--grey); align-self: center; }
+.team-list li.me { color: var(--gold-light); }
+.budget { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.budget td { padding: .7rem 0; border-bottom: 1px solid var(--line); color: var(--body); vertical-align: top; }
+.budget td:last-child { text-align: right; white-space: nowrap; color: var(--white); padding-left: 1rem; }
+.budget td small { display: block; color: var(--grey); font-size: .78rem; margin-top: .15rem; }
+.budget tr.grp th { text-align: left; padding: 1.2rem 0 .4rem; font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
+.budget tr.total td { border-bottom: 0; border-top: 1px solid var(--gold); padding-top: 1rem; font-family: var(--display); font-size: 1.3rem; text-transform: uppercase; color: var(--white); }
+.photo-grid.landscape .ph { aspect-ratio: 4/3; }
+.photo-grid.landscape .ph:nth-child(2) { transform: none; }
+#bhc-dtr { margin-bottom: 0; }
+@media (max-width: 860px) { .photo-grid.landscape { grid-template-columns: 1fr; } .photo-grid.landscape > :nth-child(3) { grid-column: auto; } }
+@media (max-width: 600px) { .sdg-goals { flex-direction: column; } .team-list li { flex-direction: column; gap: .2rem; } .sched-table tbody th { white-space: normal; } }

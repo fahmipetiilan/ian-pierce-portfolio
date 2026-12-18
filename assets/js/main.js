@@ -35,6 +35,7 @@
   const DOWNLOADS = [
     ["Curriculum Vitae (PDF)", "assets/pdf/Ian-Pierce-Pactol-CV.pdf"],
     ["Concept Report (PDF)", "assets/pdf/Concept-Report-Narrative-Implication.pdf"],
+    ["SDG Proposal (PDF)", "assets/pdf/SDG-Proposal-Fit-for-Life.pdf"],
     ["PED-Sharing Topic Report (PDF)", "assets/pdf/Environmental-Health-Inequality-Report.pdf"],
   ];
   const pad = (n) => String(n).padStart(2, "0");
