@@ -60,7 +60,7 @@
       <img src="assets/img/clinic/IMG_6233.jpg" alt="" loading="lazy">
       <div class="mv-text">
         <div class="display">Learn.<br>Serve.<br>Grow<span class="dot">.</span></div>
-        <p>BPE 117 · Coordinated School Health Program. Mindanao State University – Iligan Institute of Technology.</p>
+        <p>BPE 117 & BPE 118 · Coordinated School Health Program. Mindanao State University – Iligan Institute of Technology.</p>
       </div>
     </div>
     <div class="menu-panel">
@@ -106,7 +106,7 @@
           ${DOWNLOADS.map(([t, h]) => `<a href="${h}" target="_blank" rel="noopener">${t.replace(" (PDF)", "")}</a>`).join("")}
         </div>
       </div>
-      <div class="footer-bottom"><span>© 2026 Ian Pierce Pactol</span><span>BPE 117 · Coordinated School Health Program</span></div>
+      <div class="footer-bottom"><span>© 2026 Ian Pierce Pactol</span><span>BPE 117 & BPE 118 · Coordinated School Health Program</span></div>
     </div>
   </footer>`;
 
